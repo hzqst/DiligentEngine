@@ -716,6 +716,7 @@ Available CMake options are summarized in the table below:
 | `DILIGENT_NO_METAL`                     |     No       | Do not build Metal backend                                   |
 | `DILIGENT_NO_WEBGPU`                    |     No       | Do not build WebGPU backend                                  |
 | `DILIGENT_NO_ARCHIVER`                  |     No       | Do not build Archiver                                        |
+| `DILIGENT_NO_DSR`                       |     Yes      | Disable DirectSR, which requires Windows Developer Mode      |
 | `DILIGENT_NO_RENDER_STATE_PACKAGER`     |     No       | Do not build Render State Packager tool                      |
 | `DILIGENT_ENABLE_DRACO`                 |     No       | Enable Draco compression support in GLTF loader              |
 | `DILIGENT_USE_RAPIDJSON`                |     No       | Use rapidjson parser in GLTF loader                          |
